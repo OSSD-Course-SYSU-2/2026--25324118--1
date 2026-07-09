@@ -1,0 +1,43 @@
+<view class="container">
+  <view class="section-title">找老师</view>
+
+  <view class="filter-bar">
+    <view class="filter-section">
+      <view class="filter-label">学科</view>
+      <view class="filter-list">
+        <view class="filter-btn {{subjectFilter==='全部'?'active':''}}" bindtap="filterSubject" data-val="全部">全部</view>
+        <view class="filter-btn {{subjectFilter==='语文'?'active':''}}" bindtap="filterSubject" data-val="语文">语文</view>
+        <view class="filter-btn {{subjectFilter==='数学'?'active':''}}" bindtap="filterSubject" data-val="数学">数学</view>
+        <view class="filter-btn {{subjectFilter==='英语'?'active':''}}" bindtap="filterSubject" data-val="英语">英语</view>
+        <view class="filter-btn {{subjectFilter==='物理'?'active':''}}" bindtap="filterSubject" data-val="物理">物理</view>
+        <view class="filter-btn {{subjectFilter==='化学'?'active':''}}" bindtap="filterSubject" data-val="化学">化学</view>
+      </view>
+    </view>
+    <view class="filter-section">
+      <view class="filter-label">学段</view>
+      <view class="filter-list">
+        <view class="filter-btn {{gradeFilter==='全部'?'active':''}}" bindtap="filterGrade" data-val="全部">全部</view>
+        <view class="filter-btn {{gradeFilter==='小学'?'active':''}}" bindtap="filterGrade" data-val="小学">小学</view>
+        <view class="filter-btn {{gradeFilter==='初中'?'active':''}}" bindtap="filterGrade" data-val="初中">初中</view>
+        <view class="filter-btn {{gradeFilter==='高中'?'active':''}}" bindtap="filterGrade" data-val="高中">高中</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="teacher-list">
+    <view class="card teacher-card" wx:for="{{teachers}}" wx:key="id">
+      <view class="teacher-header">
+        <view class="teacher-avatar">{{item.name}}</view>
+        <view class="teacher-info">
+          <view class="teacher-name">{{item.name}}老师</view>
+          <view class="teacher-school">{{item.school}} · {{item.major}}</view>
+        </view>
+        <view class="code-tag">{{item.code}}</view>
+      </view>
+      <view class="teacher-tags">
+        <view class="tag" wx:for="{{item.subjects}}" wx:for-item="s" wx:key="*this">{{s}}</view>
+      </view>
+      <view class="teacher-grades">擅长学段：{{item.grades}}</view>
+    </view>
+  </view>
+</view>

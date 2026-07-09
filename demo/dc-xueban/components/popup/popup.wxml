@@ -1,0 +1,24 @@
+<view class="popup-mask" wx:if="{{show}}" bindtap="hide">
+  <view class="popup-box" catchtap="">
+    <view class="popup-title">DC学伴平台须知</view>
+    <view class="popup-content">
+      <view class="popup-item">
+        <view class="popup-dot"></view>
+        <view class="popup-text">平台无任何报名费 / 信息费</view>
+      </view>
+      <view class="popup-item">
+        <view class="popup-dot"></view>
+        <view class="popup-text">仅前三节课收取少量佣金用于风控审核</view>
+      </view>
+      <view class="popup-item">
+        <view class="popup-dot"></view>
+        <view class="popup-text">后期零抽成，教员收入全额归己</view>
+      </view>
+      <view class="popup-item">
+        <view class="popup-dot"></view>
+        <view class="popup-text">平台采用编码对接制度，保护双方安全</view>
+      </view>
+    </view>
+    <view class="popup-btn" bindtap="hide">我已了解</view>
+  </view>
+</view>

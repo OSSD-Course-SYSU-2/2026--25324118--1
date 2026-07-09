@@ -1,0 +1,54 @@
+<view class="container">
+  <view class="header">
+    <view class="header-title">DC学伴</view>
+    <view class="header-sub">大学生家教 · 编码对接 · 安全透明</view>
+  </view>
+
+  <view class="entry-list">
+    <view class="entry-card" bindtap="goTeacher">
+      <view class="entry-icon-wrap" style="background:#E8F5E9;">
+        <view class="entry-icon-text" style="color:#4CAF50;">师</view>
+      </view>
+      <view class="entry-info">
+        <view class="entry-name">找老师</view>
+        <view class="entry-desc">家长筛选优质大学生教员</view>
+      </view>
+      <view class="entry-arrow">></view>
+    </view>
+
+    <view class="entry-card" bindtap="goParent">
+      <view class="entry-icon-wrap" style="background:#E3F2FD;">
+        <view class="entry-icon-text" style="color:#1976D2;">需</view>
+      </view>
+      <view class="entry-info">
+        <view class="entry-name">发布家教需求</view>
+        <view class="entry-desc">家长一键发布辅导需求</view>
+      </view>
+      <view class="entry-arrow">></view>
+    </view>
+
+    <view class="entry-card" bindtap="goStudent">
+      <view class="entry-icon-wrap" style="background:#FFF3E0;">
+        <view class="entry-icon-text" style="color:#E65100;">单</view>
+      </view>
+      <view class="entry-info">
+        <view class="entry-name">大学生找单</view>
+        <view class="entry-desc">教员反向筛选家长需求</view>
+      </view>
+      <view class="entry-arrow">></view>
+    </view>
+  </view>
+
+  <view class="bottom-nav">
+    <view class="nav-item nav-active" bindtap="goIndex">
+      <view class="nav-icon-text">首</view>
+      <view class="nav-label">首页</view>
+    </view>
+    <view class="nav-item" bindtap="goMine">
+      <view class="nav-icon-text">我</view>
+      <view class="nav-label">我的</view>
+    </view>
+  </view>
+
+  <popup id="popup" bind:close="closePopup"></popup>
+</view>

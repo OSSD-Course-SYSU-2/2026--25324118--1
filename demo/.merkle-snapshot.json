@@ -1,0 +1,418 @@
+{
+  "rootHash": "3da1749aebf1710d1614a09fd4a67fe0b0031984179ce408ec89c6ca459d2129",
+  "timestamp": 1783535526600,
+  "fileCount": 23,
+  "files": [
+    {
+      "path": "dc-xueban-app\\vite.config.js",
+      "hash": "0ce60baddda2a9c084618ae75565303634b02f0f9e4c70739c829eb6646096eb",
+      "size": 187,
+      "modified": 1783533238979.9714
+    },
+    {
+      "path": "dc-xueban-app\\src\\App.vue",
+      "hash": "078fbd73cd1eb435731823ed6a4133a326d21ba636dae063056ad92850552bd3",
+      "size": 616,
+      "modified": 1783534918605.2683
+    },
+    {
+      "path": "dc-xueban-app\\src\\main.js",
+      "hash": "958894bd77a9f867bd0e7058f3080329b270b6e647b05dbd52589e577eaaf808",
+      "size": 194,
+      "modified": 1783534918602.268
+    },
+    {
+      "path": "dc-xueban-app\\src\\views\\Home.vue",
+      "hash": "b716595d3d44e42e113f5f5744a92e58bc7c917f61aa44c998e4ad510cf31a46",
+      "size": 3669,
+      "modified": 1783534918605.2683
+    },
+    {
+      "path": "dc-xueban-app\\src\\views\\Mine.vue",
+      "hash": "9aba9994eb2529f8faae0761d3a2559bbb7507c41ff38a4627914f808fed6dbf",
+      "size": 4299,
+      "modified": 1783534934175.864
+    },
+    {
+      "path": "dc-xueban-app\\src\\views\\ParentPost.vue",
+      "hash": "c700f7ba7ae6f7b404122892a902763fd7c923f961093b02cafc88e0761b808e",
+      "size": 2631,
+      "modified": 1783534918618.269
+    },
+    {
+      "path": "dc-xueban-app\\src\\views\\StudentAuth.vue",
+      "hash": "511c765dd64985b51d31c7813ed3233fd806405f38415cf885e48bf68540d710",
+      "size": 2871,
+      "modified": 1783534918620.2678
+    },
+    {
+      "path": "dc-xueban-app\\src\\views\\StudentFind.vue",
+      "hash": "ed0f3a807d6d30f1dfa52255c08c65a0d81d5cb664033295576b1635e3d08dcd",
+      "size": 4534,
+      "modified": 1783534918618.269
+    },
+    {
+      "path": "dc-xueban-app\\src\\views\\TeacherList.vue",
+      "hash": "f4a10dc66f22a6b7cf2eed695c6cdca9d79ccc49beb13a6aab63c3da8e241d5e",
+      "size": 4288,
+      "modified": 1783534918612.268
+    },
+    {
+      "path": "dc-xueban-app\\src\\utils\\toast.js",
+      "hash": "1180a8118488a22eedc2beb28c3e2b0ca2feddb6fc3860237bd4c213a8307c71",
+      "size": 204,
+      "modified": 1783534918620.2678
+    },
+    {
+      "path": "dc-xueban-app\\src\\router\\index.js",
+      "hash": "0a2c1e8626d7d9caeb2c3b8dbcbda2483f193f034a78cbc29e774f7f9245f27b",
+      "size": 847,
+      "modified": 1783534918605.2683
+    },
+    {
+      "path": "dc-xueban-app\\src\\mock\\data.js",
+      "hash": "3c1b872e4f915fffacb6002570b021e74664e1217c1659314a03a033272f476f",
+      "size": 2381,
+      "modified": 1783533238980.9792
+    },
+    {
+      "path": "dc-xueban-app\\src\\components\\BottomNav.vue",
+      "hash": "10da01513659678ca6926ba9f6de6280f7c00355ea675b0ea76a18d7983e6fdc",
+      "size": 1614,
+      "modified": 1783534918620.2678
+    },
+    {
+      "path": "dc-xueban-app\\src\\components\\NavBar.vue",
+      "hash": "a0eccfb44862dacff74ba7f89384fcf04a828c9c4566b8b314a1af2487b16e62",
+      "size": 1338,
+      "modified": 1783534918605.2683
+    },
+    {
+      "path": "dc-xueban-app\\src\\components\\Popup.vue",
+      "hash": "d85f5f92b1ae5cee68d97f09d323c2958bb6c98172f47e37142f7c3a96f7beb3",
+      "size": 1897,
+      "modified": 1783533238980.9792
+    },
+    {
+      "path": "dc-xueban\\app.js",
+      "hash": "65f3eca2f79953c1e19cfc570b2e623f00d68c99d9e334196717296a4b74ccdb",
+      "size": 307,
+      "modified": 1783533238916.2864
+    },
+    {
+      "path": "dc-xueban\\pages\\teacher\\teacher.js",
+      "hash": "fcee08c0fe30866e62fd097edc8dce07d9dbad376a14ba1040f68105e2d7d604",
+      "size": 1679,
+      "modified": 1783533238917.288
+    },
+    {
+      "path": "dc-xueban\\pages\\student-auth\\student-auth.js",
+      "hash": "60ba033152ec42a219ff3a95e4170a8433f6e0877da5c2dae79055f2a225e6a3",
+      "size": 290,
+      "modified": 1783533238979.9714
+    },
+    {
+      "path": "dc-xueban\\pages\\student\\student.js",
+      "hash": "9bf88085e01b63dea0111f81b29277b8b4ede8924860f06d8d4344e56443fb41",
+      "size": 1791,
+      "modified": 1783533238919.2878
+    },
+    {
+      "path": "dc-xueban\\pages\\parent\\parent.js",
+      "hash": "1c14b033f891ea1111851a975faf9455418da1487e1e0f6da232ce112cfc7727",
+      "size": 428,
+      "modified": 1783533238917.288
+    },
+    {
+      "path": "dc-xueban\\pages\\mine\\mine.js",
+      "hash": "45954de73ab916ce89a2aeaf8eac8c6e9af63a7deb765c145161b5b7d5ec879b",
+      "size": 287,
+      "modified": 1783533238979.9714
+    },
+    {
+      "path": "dc-xueban\\pages\\index\\index.js",
+      "hash": "65c9193e709736384d72860cffcad0693f9d59a327829210e8be3a460bcf4479",
+      "size": 664,
+      "modified": 1783533238917.288
+    },
+    {
+      "path": "dc-xueban\\components\\popup\\popup.js",
+      "hash": "adedb3c044e593eee9cb85f2904cee81a7d8ba8a9c9f5d0be306b729e7e70532",
+      "size": 210,
+      "modified": 1783533238917.288
+    }
+  ],
+  "tree": {
+    "hash": "3da1749aebf1710d1614a09fd4a67fe0b0031984179ce408ec89c6ca459d2129",
+    "left": {
+      "hash": "b2342596dc08f07c02e66eb4a906a98abb6485d8e8a7c92bda4db2d46fe6d320",
+      "left": {
+        "hash": "8d0ff4e54f982b5b338c4b199a717a91388d51c414463eae3fd06eda34aefc97",
+        "left": {
+          "hash": "d46410cdae7640f377f16864071ebbfbad2e0d49658bdb25df8807fb0f6efd61",
+          "left": {
+            "hash": "09f3c3afb66a85a464178f2cc60cb6b866c2146070f8a02356b5069d0b83a089",
+            "left": {
+              "hash": "078fbd73cd1eb435731823ed6a4133a326d21ba636dae063056ad92850552bd3",
+              "file": {
+                "path": "dc-xueban-app\\src\\App.vue",
+                "hash": "078fbd73cd1eb435731823ed6a4133a326d21ba636dae063056ad92850552bd3",
+                "size": 616,
+                "modified": 1783534918605.2683
+              }
+            },
+            "right": {
+              "hash": "10da01513659678ca6926ba9f6de6280f7c00355ea675b0ea76a18d7983e6fdc",
+              "file": {
+                "path": "dc-xueban-app\\src\\components\\BottomNav.vue",
+                "hash": "10da01513659678ca6926ba9f6de6280f7c00355ea675b0ea76a18d7983e6fdc",
+                "size": 1614,
+                "modified": 1783534918620.2678
+              }
+            }
+          },
+          "right": {
+            "hash": "ab37924d57e076f9481e8fa17ec1f85c65ef9be37db24e7c99ed1e71648b726f",
+            "left": {
+              "hash": "a0eccfb44862dacff74ba7f89384fcf04a828c9c4566b8b314a1af2487b16e62",
+              "file": {
+                "path": "dc-xueban-app\\src\\components\\NavBar.vue",
+                "hash": "a0eccfb44862dacff74ba7f89384fcf04a828c9c4566b8b314a1af2487b16e62",
+                "size": 1338,
+                "modified": 1783534918605.2683
+              }
+            },
+            "right": {
+              "hash": "d85f5f92b1ae5cee68d97f09d323c2958bb6c98172f47e37142f7c3a96f7beb3",
+              "file": {
+                "path": "dc-xueban-app\\src\\components\\Popup.vue",
+                "hash": "d85f5f92b1ae5cee68d97f09d323c2958bb6c98172f47e37142f7c3a96f7beb3",
+                "size": 1897,
+                "modified": 1783533238980.9792
+              }
+            }
+          }
+        },
+        "right": {
+          "hash": "87d0adf2f27735e8b2dc7c18a0a011ed0955b33b5c0d5632b4015257ebf4cfd9",
+          "left": {
+            "hash": "a98c5b568bf7eb02dea08d766f6d494ead09a57361245038b0f23b83b12ddb60",
+            "left": {
+              "hash": "958894bd77a9f867bd0e7058f3080329b270b6e647b05dbd52589e577eaaf808",
+              "file": {
+                "path": "dc-xueban-app\\src\\main.js",
+                "hash": "958894bd77a9f867bd0e7058f3080329b270b6e647b05dbd52589e577eaaf808",
+                "size": 194,
+                "modified": 1783534918602.268
+              }
+            },
+            "right": {
+              "hash": "3c1b872e4f915fffacb6002570b021e74664e1217c1659314a03a033272f476f",
+              "file": {
+                "path": "dc-xueban-app\\src\\mock\\data.js",
+                "hash": "3c1b872e4f915fffacb6002570b021e74664e1217c1659314a03a033272f476f",
+                "size": 2381,
+                "modified": 1783533238980.9792
+              }
+            }
+          },
+          "right": {
+            "hash": "d2689a91f39c554f60094a957966f5147e099f2191fcdcc0f62515f4e21d6bd2",
+            "left": {
+              "hash": "0a2c1e8626d7d9caeb2c3b8dbcbda2483f193f034a78cbc29e774f7f9245f27b",
+              "file": {
+                "path": "dc-xueban-app\\src\\router\\index.js",
+                "hash": "0a2c1e8626d7d9caeb2c3b8dbcbda2483f193f034a78cbc29e774f7f9245f27b",
+                "size": 847,
+                "modified": 1783534918605.2683
+              }
+            },
+            "right": {
+              "hash": "1180a8118488a22eedc2beb28c3e2b0ca2feddb6fc3860237bd4c213a8307c71",
+              "file": {
+                "path": "dc-xueban-app\\src\\utils\\toast.js",
+                "hash": "1180a8118488a22eedc2beb28c3e2b0ca2feddb6fc3860237bd4c213a8307c71",
+                "size": 204,
+                "modified": 1783534918620.2678
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "hash": "f81f4c6abff26bad52d89ba72f808cf67d4ec4ae61ffb883ff856b414a609005",
+        "left": {
+          "hash": "d7207bcb757dc1ec676015a93981514fbae770acba1f618aafe805db84e2d8e9",
+          "left": {
+            "hash": "06a349f5e3c45ebf6b72e136378587496276c7864325916cc2c9f7d837e6636e",
+            "left": {
+              "hash": "b716595d3d44e42e113f5f5744a92e58bc7c917f61aa44c998e4ad510cf31a46",
+              "file": {
+                "path": "dc-xueban-app\\src\\views\\Home.vue",
+                "hash": "b716595d3d44e42e113f5f5744a92e58bc7c917f61aa44c998e4ad510cf31a46",
+                "size": 3669,
+                "modified": 1783534918605.2683
+              }
+            },
+            "right": {
+              "hash": "9aba9994eb2529f8faae0761d3a2559bbb7507c41ff38a4627914f808fed6dbf",
+              "file": {
+                "path": "dc-xueban-app\\src\\views\\Mine.vue",
+                "hash": "9aba9994eb2529f8faae0761d3a2559bbb7507c41ff38a4627914f808fed6dbf",
+                "size": 4299,
+                "modified": 1783534934175.864
+              }
+            }
+          },
+          "right": {
+            "hash": "7b6172498d5c9e29b1720f4561200aa4ff5aa1ae399cd1bebf9d2ac628e4c192",
+            "left": {
+              "hash": "c700f7ba7ae6f7b404122892a902763fd7c923f961093b02cafc88e0761b808e",
+              "file": {
+                "path": "dc-xueban-app\\src\\views\\ParentPost.vue",
+                "hash": "c700f7ba7ae6f7b404122892a902763fd7c923f961093b02cafc88e0761b808e",
+                "size": 2631,
+                "modified": 1783534918618.269
+              }
+            },
+            "right": {
+              "hash": "511c765dd64985b51d31c7813ed3233fd806405f38415cf885e48bf68540d710",
+              "file": {
+                "path": "dc-xueban-app\\src\\views\\StudentAuth.vue",
+                "hash": "511c765dd64985b51d31c7813ed3233fd806405f38415cf885e48bf68540d710",
+                "size": 2871,
+                "modified": 1783534918620.2678
+              }
+            }
+          }
+        },
+        "right": {
+          "hash": "228f5b58b5a4a344c518deb28b9e653cd83d354610739f69b16a338402872bd4",
+          "left": {
+            "hash": "83bdd251c3e87916cc5a2175e5a324bc2ba49c12d0b6130fa5192a56bc19e718",
+            "left": {
+              "hash": "ed0f3a807d6d30f1dfa52255c08c65a0d81d5cb664033295576b1635e3d08dcd",
+              "file": {
+                "path": "dc-xueban-app\\src\\views\\StudentFind.vue",
+                "hash": "ed0f3a807d6d30f1dfa52255c08c65a0d81d5cb664033295576b1635e3d08dcd",
+                "size": 4534,
+                "modified": 1783534918618.269
+              }
+            },
+            "right": {
+              "hash": "f4a10dc66f22a6b7cf2eed695c6cdca9d79ccc49beb13a6aab63c3da8e241d5e",
+              "file": {
+                "path": "dc-xueban-app\\src\\views\\TeacherList.vue",
+                "hash": "f4a10dc66f22a6b7cf2eed695c6cdca9d79ccc49beb13a6aab63c3da8e241d5e",
+                "size": 4288,
+                "modified": 1783534918612.268
+              }
+            }
+          },
+          "right": {
+            "hash": "793ed46bbceacbc369b81990ec94d5631f5b89da8b9ccb610e9eab88cc7810a4",
+            "left": {
+              "hash": "0ce60baddda2a9c084618ae75565303634b02f0f9e4c70739c829eb6646096eb",
+              "file": {
+                "path": "dc-xueban-app\\vite.config.js",
+                "hash": "0ce60baddda2a9c084618ae75565303634b02f0f9e4c70739c829eb6646096eb",
+                "size": 187,
+                "modified": 1783533238979.9714
+              }
+            },
+            "right": {
+              "hash": "65f3eca2f79953c1e19cfc570b2e623f00d68c99d9e334196717296a4b74ccdb",
+              "file": {
+                "path": "dc-xueban\\app.js",
+                "hash": "65f3eca2f79953c1e19cfc570b2e623f00d68c99d9e334196717296a4b74ccdb",
+                "size": 307,
+                "modified": 1783533238916.2864
+              }
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "hash": "4938c8f298d9c04e0d50ce5c5d42607b56f8077b1d799ff6e725db1ce8ebace9",
+      "left": {
+        "hash": "591079bcdb220aeea57fabb5d302e3d55e42c55602b9ab593ea0dc40b7e481f6",
+        "left": {
+          "hash": "820a62272a20e6bb69a9a0e9ab48a82fdce41b77d71d663e40d8b1eac9d4ca34",
+          "left": {
+            "hash": "adedb3c044e593eee9cb85f2904cee81a7d8ba8a9c9f5d0be306b729e7e70532",
+            "file": {
+              "path": "dc-xueban\\components\\popup\\popup.js",
+              "hash": "adedb3c044e593eee9cb85f2904cee81a7d8ba8a9c9f5d0be306b729e7e70532",
+              "size": 210,
+              "modified": 1783533238917.288
+            }
+          },
+          "right": {
+            "hash": "65c9193e709736384d72860cffcad0693f9d59a327829210e8be3a460bcf4479",
+            "file": {
+              "path": "dc-xueban\\pages\\index\\index.js",
+              "hash": "65c9193e709736384d72860cffcad0693f9d59a327829210e8be3a460bcf4479",
+              "size": 664,
+              "modified": 1783533238917.288
+            }
+          }
+        },
+        "right": {
+          "hash": "c8c920375966436ebffd8cb736bc684982c9b2c309cab75e100f98755b32e8f2",
+          "left": {
+            "hash": "45954de73ab916ce89a2aeaf8eac8c6e9af63a7deb765c145161b5b7d5ec879b",
+            "file": {
+              "path": "dc-xueban\\pages\\mine\\mine.js",
+              "hash": "45954de73ab916ce89a2aeaf8eac8c6e9af63a7deb765c145161b5b7d5ec879b",
+              "size": 287,
+              "modified": 1783533238979.9714
+            }
+          },
+          "right": {
+            "hash": "1c14b033f891ea1111851a975faf9455418da1487e1e0f6da232ce112cfc7727",
+            "file": {
+              "path": "dc-xueban\\pages\\parent\\parent.js",
+              "hash": "1c14b033f891ea1111851a975faf9455418da1487e1e0f6da232ce112cfc7727",
+              "size": 428,
+              "modified": 1783533238917.288
+            }
+          }
+        }
+      },
+      "right": {
+        "hash": "1109952d65094c8a305cf7e86fc425c599166da35affeffca3aedd1a5427745a",
+        "left": {
+          "hash": "7a432abf294d15a77053c7a34bca8a4da2cd3bdf9c3fe22d94bc7e47a9096da4",
+          "left": {
+            "hash": "60ba033152ec42a219ff3a95e4170a8433f6e0877da5c2dae79055f2a225e6a3",
+            "file": {
+              "path": "dc-xueban\\pages\\student-auth\\student-auth.js",
+              "hash": "60ba033152ec42a219ff3a95e4170a8433f6e0877da5c2dae79055f2a225e6a3",
+              "size": 290,
+              "modified": 1783533238979.9714
+            }
+          },
+          "right": {
+            "hash": "9bf88085e01b63dea0111f81b29277b8b4ede8924860f06d8d4344e56443fb41",
+            "file": {
+              "path": "dc-xueban\\pages\\student\\student.js",
+              "hash": "9bf88085e01b63dea0111f81b29277b8b4ede8924860f06d8d4344e56443fb41",
+              "size": 1791,
+              "modified": 1783533238919.2878
+            }
+          }
+        },
+        "right": {
+          "hash": "fcee08c0fe30866e62fd097edc8dce07d9dbad376a14ba1040f68105e2d7d604",
+          "file": {
+            "path": "dc-xueban\\pages\\teacher\\teacher.js",
+            "hash": "fcee08c0fe30866e62fd097edc8dce07d9dbad376a14ba1040f68105e2d7d604",
+            "size": 1679,
+            "modified": 1783533238917.288
+          }
+        }
+      }
+    }
+  }
+}

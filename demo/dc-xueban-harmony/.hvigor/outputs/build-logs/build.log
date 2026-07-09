@@ -1,0 +1,1037 @@
+[2026-07-09T14:44:06.220] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:01:37.810] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:01:37.914] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T15:01:37.812] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T15:01:39.190] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T15:01:39.191] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=40124, sessionId exists=true
+[2026-07-09T15:01:39.219] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T15:01:39.337] [DEBUG] debug-file - java daemon started at port 45050 pid 40536
+[2026-07-09T15:01:39.390] [DEBUG] debug-file - session manager: set active socket. socketId=WO7VTKEEe1ANkmh1AAAB
+[2026-07-09T15:01:40.618] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:01:40.625] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:01:40.626] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:01:40.627] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:01:40.631] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:01:40.634] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:01:40.644] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:01:40.645] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:01:40.649] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-07-09T15:01:40.652] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:01:40.704] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:01:40.714] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:01:40.714] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:01:40.714] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:01:40.736] [ERROR] debug-file - BUILD FAILED in 101 ms 
+[2026-07-09T15:01:40.765] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:01:40.765] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:01:40.765] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:01:40.765] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:01:40.765] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:01:40.765] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:01:40.766] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:01:40.766] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:01:40.774] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:01:40.774] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:01:40.774] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:01:40.774] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:01:40.775] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:01:40.775] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:04:28.371] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:04:28.469] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T15:04:28.373] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T15:04:29.690] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T15:04:29.691] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=40536, sessionId exists=true
+[2026-07-09T15:04:29.722] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T15:04:29.737] [DEBUG] debug-file - java daemon started at port 45050 pid 38544
+[2026-07-09T15:04:29.771] [DEBUG] debug-file - session manager: set active socket. socketId=_14QVAKmk_LHlzjdAAAB
+[2026-07-09T15:04:31.109] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:04:31.116] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:04:31.117] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:04:31.118] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:04:31.120] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:04:31.123] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:04:31.132] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:04:31.132] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:04:31.137] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-07-09T15:04:31.139] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:04:31.194] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:04:31.205] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:04:31.205] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:04:31.205] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:04:31.229] [ERROR] debug-file - BUILD FAILED in 105 ms 
+[2026-07-09T15:04:31.258] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:04:31.258] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:04:31.258] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:04:31.258] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:04:31.258] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:04:31.259] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:04:31.259] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:04:31.259] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:04:31.266] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:04:31.266] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:04:31.265] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:04:31.266] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:04:31.267] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:04:31.268] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:18:32.348] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:18:32.452] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T15:18:32.350] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T15:18:33.607] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T15:18:33.608] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=38544, sessionId exists=true
+[2026-07-09T15:18:33.636] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T15:18:33.649] [DEBUG] debug-file - java daemon started at port 45050 pid 13468
+[2026-07-09T15:18:33.683] [DEBUG] debug-file - session manager: set active socket. socketId=da3IF6dhuq-UFg2cAAAB
+[2026-07-09T15:18:35.167] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:18:35.177] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:18:35.177] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:18:35.179] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:18:35.183] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:18:35.187] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:18:35.197] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:18:35.198] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:18:35.202] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-07-09T15:18:35.205] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:18:35.262] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:18:35.273] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:18:35.273] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:18:35.273] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:18:35.292] [ERROR] debug-file - BUILD FAILED in 104 ms 
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:18:35.321] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:18:35.329] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:18:35.330] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:18:35.328] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:18:35.329] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:18:35.330] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:18:35.330] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:22:30.529] [DEBUG] debug-file - session manager: set active socket. socketId=ov_fgRwq7d-yCcHnAAAD
+[2026-07-09T15:22:30.541] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:22:30.548] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:22:30.549] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:22:30.550] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:22:30.552] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:22:30.555] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:22:30.564] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:22:30.565] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:22:30.569] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-07-09T15:22:30.574] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:22:30.632] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:22:30.644] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:22:30.644] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:22:30.644] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:22:30.663] [ERROR] debug-file - BUILD FAILED in 107 ms 
+[2026-07-09T15:22:30.690] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:22:30.691] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:22:30.691] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:22:30.691] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:22:30.691] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:22:30.691] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:22:30.691] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:22:30.691] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:22:30.698] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:22:30.700] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:22:30.701] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:22:30.699] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:22:30.701] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:22:30.702] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:26:00.264] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:26:00.366] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T15:26:00.266] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T15:26:01.613] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T15:26:01.614] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=13468, sessionId exists=true
+[2026-07-09T15:26:01.642] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T15:26:01.656] [DEBUG] debug-file - java daemon started at port 45050 pid 36408
+[2026-07-09T15:26:01.689] [DEBUG] debug-file - session manager: set active socket. socketId=0KwFCt3NenAtcOJ-AAAB
+[2026-07-09T15:26:03.032] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:26:03.039] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:26:03.040] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:26:03.041] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:26:03.043] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:26:03.046] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:26:03.055] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:26:03.056] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:26:03.061] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-07-09T15:26:03.064] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:26:03.116] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:26:03.127] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:26:03.128] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:26:03.128] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:26:03.147] [ERROR] debug-file - BUILD FAILED in 99 ms 
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:26:03.175] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:26:03.182] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:26:03.183] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:26:03.181] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:26:03.181] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:26:03.183] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:26:03.184] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:28:04.383] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:28:04.479] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T15:28:04.385] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T15:28:05.680] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T15:28:05.682] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=36408, sessionId exists=true
+[2026-07-09T15:28:05.710] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T15:28:05.724] [DEBUG] debug-file - java daemon started at port 45050 pid 47540
+[2026-07-09T15:28:05.754] [DEBUG] debug-file - session manager: set active socket. socketId=5qGvj3A2RsUKByj9AAAB
+[2026-07-09T15:28:06.683] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:28:06.689] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:28:06.690] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:28:06.691] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:28:06.693] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:28:06.695] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:28:06.704] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:28:06.705] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:28:06.709] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-07-09T15:28:06.712] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:28:06.764] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:28:06.773] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:28:06.774] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:28:06.774] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:28:06.792] [ERROR] debug-file - BUILD FAILED in 96 ms 
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:28:06.819] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:28:06.826] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:28:06.827] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:28:06.825] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:28:06.825] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:28:06.827] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:28:06.827] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:42:36.402] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:42:36.507] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T15:42:36.404] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T15:42:37.767] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T15:42:37.768] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=47540, sessionId exists=true
+[2026-07-09T15:42:37.795] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T15:42:37.809] [DEBUG] debug-file - java daemon started at port 45050 pid 41232
+[2026-07-09T15:42:37.843] [DEBUG] debug-file - session manager: set active socket. socketId=aB7WsKHLDmVR8_RlAAAB
+[2026-07-09T15:42:39.207] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:42:39.214] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:42:39.215] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:42:39.216] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:42:39.219] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:42:39.222] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:42:39.232] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:42:39.233] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:42:39.238] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-07-09T15:42:39.241] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:42:39.294] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:42:39.304] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:42:39.304] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:42:39.304] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:42:39.324] [ERROR] debug-file - BUILD FAILED in 101 ms 
+[2026-07-09T15:42:39.353] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:42:39.354] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:42:39.354] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:42:39.354] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:42:39.354] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:42:39.354] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:42:39.354] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:42:39.354] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:42:39.361] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:42:39.362] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:42:39.360] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:42:39.360] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:42:39.361] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:42:39.361] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:53:10.043] [DEBUG] debug-file - session manager: set active socket. socketId=lWlxpm1zVK41EzKIAAAD
+[2026-07-09T15:53:10.088] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:53:10.107] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:53:10.108] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:53:10.109] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:53:10.117] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:53:10.121] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:53:10.135] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:53:10.137] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:53:10.143] [DEBUG] debug-file - Cache service initialization finished in 8 ms 
+[2026-07-09T15:53:10.148] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:53:10.254] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:53:10.266] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:53:10.266] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:53:10.266] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:53:10.288] [ERROR] debug-file - BUILD FAILED in 164 ms 
+[2026-07-09T15:53:10.319] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:53:10.320] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:53:10.320] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:53:10.320] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:53:10.320] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:53:10.320] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:53:10.320] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:53:10.321] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:53:10.329] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:53:10.330] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:53:10.328] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:53:10.329] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:53:10.331] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:53:10.332] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:53:35.602] [DEBUG] debug-file - session manager: set active socket. socketId=EZVu1DnJxjIyH0gPAAAF
+[2026-07-09T15:53:35.612] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:53:35.619] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:53:35.620] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:53:35.621] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:53:35.623] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:53:35.625] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:53:35.635] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:53:35.636] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:53:35.641] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-07-09T15:53:35.644] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:53:35.703] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:53:35.714] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:53:35.715] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:53:35.715] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:53:35.733] [ERROR] debug-file - BUILD FAILED in 106 ms 
+[2026-07-09T15:53:35.763] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:53:35.763] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:53:35.763] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:53:35.763] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:53:35.763] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:53:35.763] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:53:35.764] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:53:35.764] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:53:35.773] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:53:35.773] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:53:35.770] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:53:35.770] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:53:35.773] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:53:35.774] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:56:49.770] [DEBUG] debug-file - session manager: set active socket. socketId=6jd-vfcqu6oDOh9wAAAH
+[2026-07-09T15:56:49.783] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:56:49.793] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:56:49.794] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:56:49.795] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:56:49.798] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:56:49.800] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:56:49.812] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:56:49.813] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:56:49.818] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-07-09T15:56:49.822] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:56:49.884] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:56:49.895] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:56:49.895] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:56:49.895] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:56:49.914] [ERROR] debug-file - BUILD FAILED in 112 ms 
+[2026-07-09T15:56:49.945] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:56:49.946] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:56:49.946] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:56:49.946] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:56:49.946] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:56:49.946] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:56:49.946] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:56:49.946] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:56:49.953] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:56:49.954] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:56:49.957] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:56:49.957] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:56:49.956] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:56:49.958] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:57:32.404] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T15:57:32.503] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T15:57:32.406] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T15:57:33.748] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T15:57:33.749] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=41232, sessionId exists=true
+[2026-07-09T15:57:33.777] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T15:57:33.791] [DEBUG] debug-file - java daemon started at port 45050 pid 47840
+[2026-07-09T15:57:33.823] [DEBUG] debug-file - session manager: set active socket. socketId=Ln7Y3k49PeIoDpYNAAAB
+[2026-07-09T15:57:35.200] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:57:35.206] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T15:57:35.207] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T15:57:35.208] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T15:57:35.210] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T15:57:35.212] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T15:57:35.223] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T15:57:35.224] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T15:57:35.229] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-07-09T15:57:35.231] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T15:57:35.283] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T15:57:35.294] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T15:57:35.294] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:57:35.294] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T15:57:35.311] [ERROR] debug-file - BUILD FAILED in 98 ms 
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T15:57:35.345] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T15:57:35.353] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:57:35.354] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T15:57:35.351] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T15:57:35.351] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T15:57:35.353] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T15:57:35.354] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T16:02:21.957] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-07-09T16:02:22.060] [DEBUG] debug-file - env: daemon=true
+[2026-07-09T16:02:21.959] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', dependencies: {} }
+[2026-07-09T16:02:23.051] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\23263\AppData\Local\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-07-09T16:02:23.052] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=47840, sessionId exists=true
+[2026-07-09T16:02:23.082] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-07-09T16:02:23.095] [DEBUG] debug-file - java daemon started at port 45050 pid 47260
+[2026-07-09T16:02:23.156] [DEBUG] debug-file - session manager: set active socket. socketId=ixywAyJuDfJ3Gk1vAAAB
+[2026-07-09T16:02:24.512] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T16:02:24.519] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-07-09T16:02:24.520] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-07-09T16:02:24.521] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-07-09T16:02:24.523] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-07-09T16:02:24.525] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-07-09T16:02:24.535] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-07-09T16:02:24.536] [DEBUG] debug-file - Since current hvigor version 6.24.3 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-07-09T16:02:24.540] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-07-09T16:02:24.543] [DEBUG] debug-file - hvigorfile, resolving C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+[2026-07-09T16:02:24.605] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-07-09T16:02:24.617] [ERROR] debug-file - [31m00302037 Script Error
+Error Message: Failed to load or execute hvigorfile.ts: Maximum call stack size exceeded 
+At file: C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts
+
+* Try the following:
+  > Check whether the content of the hvigorfile.ts is correct.
+  > Set the stacktrace field in the hvigor-config.json5 file to true and check the stack information.
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-07-09T16:02:24.617] [DEBUG] debug-file - ERROR: stacktrace = RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T16:02:24.618] [ERROR] debug-file - RangeError: Maximum call stack size exceeded
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:83)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+    at Object.get [as appTasks] (C:\Users\23263\IDEProjects\demo\dc-xueban-harmony\hvigorfile.ts:5:103)
+[2026-07-09T16:02:24.637] [ERROR] debug-file - BUILD FAILED in 110 ms 
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Cleanup worker 0.
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Cleanup worker 1.
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-07-09T16:02:24.669] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-07-09T16:02:24.678] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T16:02:24.679] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-07-09T16:02:24.676] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-07-09T16:02:24.676] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-07-09T16:02:24.678] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-07-09T16:02:24.678] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.

@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/TeacherList",
+    "pages/ParentPost",
+    "pages/StudentFind",
+    "pages/Mine",
+    "pages/StudentAuth"
+  ]
+}

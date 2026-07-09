@@ -1,0 +1,49 @@
+<view class="container">
+  <view class="section-title">发布家教需求</view>
+
+  <view class="card">
+    <view class="form-group">
+      <view class="form-label">孩子学段</view>
+      <view class="tag-list">
+        <view class="tag-item {{gradeIdx===0?'tag-active':''}}" bindtap="selectGrade" data-idx="0">幼儿园</view>
+        <view class="tag-item {{gradeIdx===1?'tag-active':''}}" bindtap="selectGrade" data-idx="1">小学</view>
+        <view class="tag-item {{gradeIdx===2?'tag-active':''}}" bindtap="selectGrade" data-idx="2">初中</view>
+        <view class="tag-item {{gradeIdx===3?'tag-active':''}}" bindtap="selectGrade" data-idx="3">高中</view>
+        <view class="tag-item {{gradeIdx===4?'tag-active':''}}" bindtap="selectGrade" data-idx="4">成人</view>
+      </view>
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">辅导科目</view>
+      <view class="tag-list">
+        <view class="tag-item {{subjectIdx===0?'tag-active':''}}" bindtap="selectSubject" data-idx="0">语文</view>
+        <view class="tag-item {{subjectIdx===1?'tag-active':''}}" bindtap="selectSubject" data-idx="1">数学</view>
+        <view class="tag-item {{subjectIdx===2?'tag-active':''}}" bindtap="selectSubject" data-idx="2">英语</view>
+        <view class="tag-item {{subjectIdx===3?'tag-active':''}}" bindtap="selectSubject" data-idx="3">物理</view>
+        <view class="tag-item {{subjectIdx===4?'tag-active':''}}" bindtap="selectSubject" data-idx="4">化学</view>
+        <view class="tag-item {{subjectIdx===5?'tag-active':''}}" bindtap="selectSubject" data-idx="5">生物</view>
+        <view class="tag-item {{subjectIdx===6?'tag-active':''}}" bindtap="selectSubject" data-idx="6">钢琴</view>
+        <view class="tag-item {{subjectIdx===7?'tag-active':''}}" bindtap="selectSubject" data-idx="7">美术</view>
+      </view>
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">家长住址到中大南校区通勤时间</view>
+      <input class="form-input" placeholder="如：地铁30分钟" placeholder-class="placeholder" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">家长联系方式</view>
+      <input class="form-input" placeholder="请输入手机号（仅展示脱敏信息）" placeholder-class="placeholder" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">需求备注</view>
+      <textarea class="form-textarea" placeholder="请描述具体需求，如上课频率、时间偏好等" placeholder-class="placeholder" />
+    </view>
+  </view>
+
+  <view class="btn-primary" bindtap="submitForm">提交需求</view>
+
+  <view class="tip">提交后系统将生成家长对接编码（P开头），教员通过编码联系您</view>
+</view>

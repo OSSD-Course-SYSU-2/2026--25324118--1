@@ -1,0 +1,65 @@
+<view class="container">
+  <view class="profile-header">
+    <view class="profile-avatar">我</view>
+    <view class="profile-text">
+      <view class="profile-name">用户</view>
+      <view class="profile-desc">选择您的身份进入</view>
+    </view>
+  </view>
+
+  <view class="section-title">身份入口</view>
+
+  <view class="card identity-card" bindtap="goStudentAuth">
+    <view class="identity-icon" style="background:#E8F5E9;">
+      <view class="identity-icon-text" style="color:#4CAF50;">学</view>
+    </view>
+    <view class="identity-info">
+      <view class="identity-name">大学生认证</view>
+      <view class="identity-desc">认证后可浏览家长需求、接单授课</view>
+    </view>
+    <view class="identity-arrow">></view>
+  </view>
+
+  <view class="card identity-card" bindtap="goParentEntry">
+    <view class="identity-icon" style="background:#E3F2FD;">
+      <view class="identity-icon-text" style="color:#1976D2;">家</view>
+    </view>
+    <view class="identity-info">
+      <view class="identity-name">家长入口</view>
+      <view class="identity-desc">无需认证，可直接发布家教需求、浏览教员</view>
+    </view>
+    <view class="identity-arrow">></view>
+  </view>
+
+  <view class="section-title" style="margin-top:40rpx;">平台规则</view>
+
+  <view class="card rule-card">
+    <view class="rule-item">
+      <view class="rule-dot"></view>
+      <view class="rule-text">平台无任何报名费/信息费</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-dot"></view>
+      <view class="rule-text">仅前三节课收取少量佣金用于风控审核</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-dot"></view>
+      <view class="rule-text">后期零抽成，教员收入全额归己</view>
+    </view>
+    <view class="rule-item">
+      <view class="rule-dot"></view>
+      <view class="rule-text">编码对接制度，保护双方隐私与安全</view>
+    </view>
+  </view>
+
+  <view class="bottom-nav">
+    <view class="nav-item" bindtap="goIndex">
+      <view class="nav-icon-text">首</view>
+      <view class="nav-label">首页</view>
+    </view>
+    <view class="nav-item nav-active">
+      <view class="nav-icon-text">我</view>
+      <view class="nav-label">我的</view>
+    </view>
+  </view>
+</view>

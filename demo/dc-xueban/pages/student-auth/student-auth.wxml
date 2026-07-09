@@ -1,0 +1,46 @@
+<view class="container">
+  <view class="section-title">大学生认证</view>
+
+  <view class="card">
+    <view class="form-group">
+      <view class="form-label">所在学校</view>
+      <input class="form-input" placeholder="如：中山大学" placeholder-class="placeholder" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">所学专业</view>
+      <input class="form-input" placeholder="如：数学与应用数学" placeholder-class="placeholder" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">联系方式</view>
+      <input class="form-input" placeholder="请输入手机号（仅展示脱敏信息）" placeholder-class="placeholder" />
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">学生证上传</view>
+      <view class="upload-area">
+        <view class="upload-placeholder">+</view>
+        <view class="upload-text">点击上传学生证照片</view>
+      </view>
+    </view>
+
+    <view class="form-group">
+      <view class="form-label">擅长科目</view>
+      <view class="tag-list">
+        <view class="tag-item {{subjectIdx===0?'tag-active':''}}" bindtap="selectSubject" data-idx="0">语文</view>
+        <view class="tag-item {{subjectIdx===1?'tag-active':''}}" bindtap="selectSubject" data-idx="1">数学</view>
+        <view class="tag-item {{subjectIdx===2?'tag-active':''}}" bindtap="selectSubject" data-idx="2">英语</view>
+        <view class="tag-item {{subjectIdx===3?'tag-active':''}}" bindtap="selectSubject" data-idx="3">物理</view>
+        <view class="tag-item {{subjectIdx===4?'tag-active':''}}" bindtap="selectSubject" data-idx="4">化学</view>
+        <view class="tag-item {{subjectIdx===5?'tag-active':''}}" bindtap="selectSubject" data-idx="5">生物</view>
+        <view class="tag-item {{subjectIdx===6?'tag-active':''}}" bindtap="selectSubject" data-idx="6">钢琴</view>
+        <view class="tag-item {{subjectIdx===7?'tag-active':''}}" bindtap="selectSubject" data-idx="7">美术</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="btn-primary" bindtap="submitAuth">提交认证</view>
+
+  <view class="tip">认证通过后将生成教员对接编码（T开头），家长可通过编码联系您</view>
+</view>

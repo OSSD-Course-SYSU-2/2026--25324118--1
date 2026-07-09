@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "DC学伴家教对接平台"
+    },
+    {
+      "name": "ability_desc",
+      "value": "DC学伴主界面"
+    },
+    {
+      "name": "ability_label",
+      "value": "DC学伴"
+    }
+  ]
+}

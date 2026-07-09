@@ -1,0 +1,10 @@
+{
+  "modelVersion": "6.1.1",
+  "name": "dc-xueban-harmony",
+  "version": "1.0.0",
+  "description": "DC学伴 - 家教对接平台",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}

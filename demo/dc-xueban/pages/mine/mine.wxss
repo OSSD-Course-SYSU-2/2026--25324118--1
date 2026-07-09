@@ -1,0 +1,144 @@
+.profile-header {
+  display: flex;
+  align-items: center;
+  padding: 40rpx 0;
+}
+
+.profile-avatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: #E8F5E9;
+  color: #4CAF50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.profile-text {
+  margin-left: 24rpx;
+}
+
+.profile-name {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #333;
+}
+
+.profile-desc {
+  font-size: 24rpx;
+  color: #999;
+  margin-top: 6rpx;
+}
+
+.identity-card {
+  display: flex;
+  align-items: center;
+  padding: 36rpx 30rpx;
+}
+
+.identity-icon {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.identity-icon-text {
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.identity-info {
+  flex: 1;
+  margin-left: 24rpx;
+}
+
+.identity-name {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #333;
+}
+
+.identity-desc {
+  font-size: 24rpx;
+  color: #999;
+  margin-top: 6rpx;
+}
+
+.identity-arrow {
+  color: #ccc;
+  font-size: 32rpx;
+  font-weight: 300;
+}
+
+.rule-card {
+  padding: 30rpx;
+}
+
+.rule-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20rpx;
+}
+
+.rule-item:last-child {
+  margin-bottom: 0;
+}
+
+.rule-dot {
+  width: 12rpx;
+  height: 12rpx;
+  border-radius: 50%;
+  background: #4CAF50;
+  margin-top: 14rpx;
+  margin-right: 16rpx;
+  flex-shrink: 0;
+}
+
+.rule-text {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.6;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 110rpx;
+  background: #fff;
+  display: flex;
+  border-top: 1rpx solid #eee;
+  z-index: 100;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+}
+
+.nav-item.nav-active {
+  color: #4CAF50;
+}
+
+.nav-icon-text {
+  font-size: 36rpx;
+  font-weight: 700;
+}
+
+.nav-label {
+  font-size: 22rpx;
+  margin-top: 4rpx;
+}
